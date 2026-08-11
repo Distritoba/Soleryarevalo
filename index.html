@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soler y Arévalo · Palermo Hollywood · Proyección Airbnb · Distrito BA</title>
+<link href="https://fonts.googleapis.com/css2?family=Bakbak+One&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--green:#2E5634;--green-dark:#1e3b22;--cream:#F2EFEB;--gold:#C9A84C;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Inter',sans-serif;background:var(--cream);color:#222;}
+nav{background:var(--green-dark);padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;height:50px;position:sticky;top:0;z-index:100;}
+.nav-logo{font-family:'Bakbak One',sans-serif;color:var(--gold);font-size:1rem;letter-spacing:1px;}
+.nav-links{display:flex;gap:1rem;}
+.nav-links a{color:rgba(255,255,255,0.88);text-decoration:none;font-size:0.72rem;font-weight:500;text-transform:uppercase;letter-spacing:0.5px;}
+.hero{background:linear-gradient(135deg,var(--green-dark) 0%,var(--green) 60%,#3d7044 100%);color:white;padding:3rem 1.5rem 2.5rem;text-align:center;}
+.hero-badge{display:inline-block;background:rgba(201,168,76,0.2);border:1px solid var(--gold);color:var(--gold);font-size:0.65rem;letter-spacing:2px;text-transform:uppercase;padding:0.25rem 0.75rem;border-radius:20px;margin-bottom:1.25rem;}
+.hero h1{font-family:'Bakbak One',sans-serif;font-size:1.6rem;margin-bottom:0.4rem;}
+.hero p{color:rgba(255,255,255,0.85);font-size:0.85rem;margin-bottom:2rem;}
+.hero-stats{display:flex;justify-content:center;gap:2.5rem;flex-wrap:wrap;}
+.stat{text-align:center;}
+.stat-value{font-family:'Bakbak One',sans-serif;font-size:1.8rem;color:var(--gold);display:block;}
+.stat-label{font-size:0.68rem;color:rgba(255,255,255,0.80);letter-spacing:1px;text-transform:uppercase;margin-top:0.2rem;}
+sec{display:block;padding:2.5rem 1.5rem;max-width:900px;margin:0 auto;}
+.stag{font-size:0.65rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:0.4rem;}
+h2{font-family:'Bakbak One',sans-serif;font-size:1.5rem;color:var(--green-dark);margin-bottom:1.25rem;}
+hr{border:none;border-top:1px solid rgba(0,0,0,0.08);}
+.historia{background:white;border-radius:12px;padding:1.25rem 1.5rem;margin-bottom:1.5rem;border-left:4px solid var(--gold);}
+.historia h3{font-family:'Bakbak One',sans-serif;font-size:1rem;color:var(--green-dark);margin-bottom:0.5rem;}
+.historia p{font-size:0.85rem;color:#555;line-height:1.7;}
+.depto-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:start;}
+.depto-info p{font-size:0.88rem;line-height:1.7;color:#444;margin-bottom:0.75rem;}
+.am-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0.5rem;}
+.am{background:white;border-radius:8px;padding:0.6rem 0.8rem;font-size:0.8rem;font-weight:500;border:1px solid rgba(0,0,0,0.06);display:flex;align-items:center;gap:0.4rem;color:#333;}
+.am.gold{border-color:var(--gold);background:rgba(201,168,76,0.06);}
+.mstats{display:grid;grid-template-columns:repeat(3,1fr);gap:0.75rem;margin-bottom:1.5rem;}
+.mstat{background:white;border-radius:10px;padding:1rem;text-align:center;border:1px solid rgba(0,0,0,0.06);}
+.mstat .v{font-family:'Bakbak One',sans-serif;font-size:1.4rem;color:var(--green);}
+.mstat .l{font-size:0.7rem;color:#444;margin-top:0.2rem;}
+table.mt{width:100%;border-collapse:collapse;background:white;border-radius:10px;overflow:hidden;font-size:0.8rem;margin-top:0.75rem;}
+table.mt th{background:var(--green);color:white;padding:0.6rem 0.8rem;text-align:left;font-size:0.7rem;text-transform:uppercase;}
+table.mt td{padding:0.6rem 0.8rem;border-bottom:1px solid rgba(0,0,0,0.05);}
+table.mt tr:last-child td{border-bottom:none;}
+table.mt tr:nth-child(even) td{background:rgba(242,239,235,0.5);}
+.hlrow td{background:rgba(201,168,76,0.1)!important;font-weight:600;}
+.mnote{font-size:0.72rem;color:#555;margin-top:0.75rem;font-style:italic;}
+.hint{font-size:0.85rem;color:#555;line-height:1.6;margin-bottom:1.25rem;}
+.hw{overflow-x:auto;margin-bottom:1.75rem;}
+table.hm{border-collapse:collapse;font-size:0.72rem;min-width:580px;width:100%;}
+table.hm th{padding:0.45rem 0.6rem;text-align:center;background:var(--green);color:white;font-weight:500;font-size:0.7rem;}
+table.hm th:first-child{text-align:left;min-width:52px;}
+table.hm td{padding:0.4rem 0.55rem;text-align:center;border:1px solid rgba(255,255,255,0.2);}
+.btitle{font-size:0.82rem;font-weight:600;color:var(--green-dark);margin:1.5rem 0 0.6rem;}
+table.bt{width:100%;border-collapse:collapse;background:white;border-radius:10px;overflow:hidden;font-size:0.82rem;}
+table.bt th{background:var(--green);color:white;padding:0.6rem 0.9rem;text-align:right;font-size:0.7rem;text-transform:uppercase;}
+table.bt th:first-child{text-align:left;}
+table.bt td{padding:0.55rem 0.9rem;border-bottom:1px solid rgba(0,0,0,0.05);text-align:right;}
+table.bt td:first-child{text-align:left;color:#666;}
+table.bt tr:nth-child(even) td{background:rgba(242,239,235,0.4);}
+table.bt .sub td{border-top:1px solid rgba(0,0,0,0.1);font-weight:600;}
+table.bt .sub td:first-child{color:var(--green-dark);}
+table.bt .tot td{background:var(--green)!important;color:white;font-weight:700;}
+.neg{color:#c0392b!important;}
+table.mly{width:100%;border-collapse:collapse;background:white;border-radius:10px;overflow:hidden;font-size:0.82rem;margin-bottom:1.5rem;}
+table.mly th{background:var(--green);color:white;padding:0.6rem 0.9rem;text-align:right;font-size:0.7rem;text-transform:uppercase;}
+table.mly th:first-child{text-align:left;}
+table.mly td{padding:0.55rem 0.9rem;border-bottom:1px solid rgba(0,0,0,0.05);text-align:right;}
+table.mly td:first-child{text-align:left;font-weight:500;}
+table.mly tr:nth-child(even) td{background:rgba(242,239,235,0.5);}
+table.mly .tr td{background:var(--gold)!important;color:white;font-weight:700;}
+.cc{background:white;border-radius:14px;padding:1.25rem;margin-bottom:1.5rem;}
+.ct{font-size:0.72rem;color:#555;margin-bottom:0.75rem;text-transform:uppercase;letter-spacing:1px;}
+.sgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;}
+.si{background:white;border-radius:10px;padding:1.1rem;border:1px solid rgba(0,0,0,0.06);}
+.si h4{font-size:0.85rem;font-weight:600;color:var(--green-dark);margin-bottom:0.4rem;}
+.si p{font-size:0.78rem;color:#555;line-height:1.6;}
+footer{background:var(--green-dark);color:rgba(255,255,255,0.80);text-align:center;padding:1.5rem;font-size:0.75rem;}
+footer strong{color:var(--gold);}
+table.mt td,table.hm td,table.bt td,table.mly td{color:#222;}
+.am{color:#333;}
+@media(max-width:640px){.depto-grid{grid-template-columns:1fr;}.mstats{grid-template-columns:repeat(2,1fr);}.sgrid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<nav>
+  <span class="nav-logo">DISTRITO BA</span>
+  <div class="nav-links">
+    <a href="#depto">El Depto</a>
+    <a href="#mercado">Mercado</a>
+    <a href="#heatmap">Escenarios</a>
+    <a href="#proy">Proyección</a>
+    <a href="#est">Estrategia</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-badge">Proyección Airbnb · Distrito BA</div>
+  <h1>Soler y Arévalo · Palermo Hollywood</h1>
+  <p>2 ambientes · 4 huéspedes · 1 dorm · 1 baño · Palermo Hollywood · CABA</p>
+  <div class="hero-stats">
+    <div class="stat"><span class="stat-value">$68/n</span><span class="stat-label">Precio promedio base</span></div>
+    <div class="stat"><span class="stat-value">&gt;80%</span><span class="stat-label">Ocupación objetivo</span></div>
+    <div class="stat"><span class="stat-value">$944/mes</span><span class="stat-label">Neto mensual (con PM)</span></div>
+  </div>
+</div>
+
+<hr>
+
+<sec id="depto">
+  <p class="stag">01 · El Depto</p>
+  <h2>El departamento</h2>
+  <div class="historia">
+    <h3>📍 Palermo Hollywood — Alta demanda internacional</h3>
+    <p>Soler y Arévalo está en el corazón de Palermo Hollywood, uno de los barrios con mayor demanda internacional de Buenos Aires. A pasos de los mejores restaurantes y bares de Palermo, con excelente conectividad en subte y metrobús. Para el huésped de Airbnb, Palermo es la dirección que aparece en todas las guías de viaje y que acorta el tiempo de decisión de reserva.</p>
+  </div>
+  <div class="depto-grid">
+    <div class="depto-info">
+      <p>Departamento de 2 ambientes con living-comedor amplio, parquet en espiga, luz natural excepcional y balcón al exterior. El living integra una cocina completamente equipada con mesada de madera, heladera, cocina a gas, microondas, cafetera, tostadora y pava eléctrica.</p>
+      <p>El dormitorio tiene cama king con cabecera tapizada en gris, placares y aire acondicionado. El sofá cama en el living suma capacidad para 2 huéspedes adicionales, permitiendo alojar grupos de hasta 4 personas. Baño completo con bañera, ducha y bidet.</p>
+    </div>
+    <div class="am-grid">
+      <div class="am gold">📍 Palermo Hollywood — alta demanda</div>
+      <div class="am gold">🛏️ Cama king size</div>
+      <div class="am gold">🍳 Cocina totalmente equipada</div>
+      <div class="am gold">👥 Capacidad hasta 4 huéspedes</div>
+      <div class="am">🌿 Balcón exterior</div>
+      <div class="am">❄️ Aire acondicionado</div>
+      <div class="am">🏠 Parquet en espiga</div>
+      <div class="am">🛋️ Sofá cama para 2 huéspedes</div>
+      <div class="am">☕ Cafetera · Tostadora · Pava</div>
+      <div class="am">🚿 Baño completo con bañera</div>
+      <div class="am">🏘️ Edificio con portero</div>
+      <div class="am">❄️ Aire acondicionado</div>
+      <div class="am">🍷 Living-comedor con mesa</div>
+      <div class="am">📶 WiFi alta velocidad</div>
+    </div>
+  </div>
+</sec>
+
+<hr>
+
+<sec id="mercado">
+  <p class="stag">02 · Mercado</p>
+  <h2>Análisis de mercado</h2>
+  <div class="mstats">
+    <div class="mstat"><div class="v">$65–75</div><div class="l">ADR promedio CABA</div></div>
+    <div class="mstat"><div class="v">$55–80</div><div class="l">Rango Palermo Hollywood</div></div>
+    <div class="mstat"><div class="v">~50%</div><div class="l">Ocupación media ciudad</div></div>
+    <div class="mstat"><div class="v">&gt;80%</div><div class="l">Objetivo con PM + pricing</div></div>
+    <div class="mstat"><div class="v">$50–60</div><div class="l">Precio base arranque (2-3 hués.)</div></div>
+    <div class="mstat"><div class="v">+$15-20</div><div class="l">Extra por 4to huésped</div></div>
+  </div>
+  <table class="mt">
+    <thead><tr><th>Segmento</th><th>ADR</th><th>Ocupación</th><th>Notas</th></tr></thead>
+    <tbody>
+      <tr><td>Mediana CABA (toda la ciudad)</td><td>~$60-65/n</td><td>~50%</td><td>Promedio general sin gestión PM</td></tr>
+      <tr><td>1 dorm Palermo sin gestión profesional</td><td>$55-65/n</td><td>60-68%</td><td>Anuncio sin posicionar, precios estáticos</td></tr>
+      <tr><td>1 dorm Palermo Hollywood con PM</td><td>$60-70/n</td><td>78-82%</td><td>Gestión activa + pricing dinámico estacional</td></tr>
+      <tr><td>Palermo Hollywood consolidado (Guest Favorite)</td><td>$70-80/n</td><td>83-85%</td><td>Badge activo + extra por 4to huésped</td></tr>
+      <tr class="hlrow"><td><strong>Soler y Arévalo — escenario base</strong></td><td><strong>$68/n promedio</strong></td><td><strong>83%</strong></td><td>Precio base $50-60 + extra 4to hués. + PM</td></tr>
+      <tr><td>Potencial optimista (anuncio consolidado)</td><td>$80/n promedio</td><td>85%</td><td>Guest Favorite + decoración mejorada</td></tr>
+    </tbody>
+  </table>
+  <p class="mnote">Fuentes: TheLatinvestor Buenos Aires Airbnb 2026 · AirROI STR Report 2026 · Airbtics Buenos Aires 2026</p>
+</sec>
+
+<hr>
+
+<sec id="heatmap">
+  <p class="stag">03 · Mapa de calor</p>
+  <h2>¿Cuánto podés ganar?</h2>
+  <p class="hint">Neto mensual para el propietario según precio/noche y ocupación. Descuenta comisión Airbnb (15,5%) + PM Distrito BA (20%) + expensas ($200/mes). La celda <strong>★</strong> es el escenario base ($68/n promedio · 83%). El objetivo es mantener ocupación &gt;80% ajustando precios por temporada, no reduciendo disponibilidad.</p>
+  <div class="hw"><table class="hm" id="hmTbl"></table></div>
+
+  <div class="btitle">Desglose del ingreso neto por escenario</div>
+  <table class="bt">
+    <thead><tr><th>Concepto</th><th>Conservador<br><small>$55/n · 82%</small></th><th>Base<br><small>$68/n · 83%</small></th><th>Optimista<br><small>$80/n · 85%</small></th></tr></thead>
+    <tbody>
+      <tr><td>Ingreso bruto mensual</td><td>$1.353</td><td>$1.693</td><td>$2.040</td></tr>
+      <tr><td class="neg">— Comisión Airbnb (15,5%)</td><td class="neg">−$210</td><td class="neg">−$262</td><td class="neg">−$316</td></tr>
+      <tr class="sub"><td>= Neto post-comisión</td><td>$1.143</td><td>$1.430</td><td>$1.724</td></tr>
+      <tr><td class="neg">— PM Distrito BA (20%)</td><td class="neg">−$229</td><td class="neg">−$286</td><td class="neg">−$345</td></tr>
+      <tr class="sub"><td>= Neto post-PM</td><td>$914</td><td>$1.144</td><td>$1.379</td></tr>
+      <tr><td class="neg">— Expensas y servicios</td><td class="neg">−$200</td><td class="neg">−$200</td><td class="neg">−$200</td></tr>
+      <tr class="tot"><td>= Neto mensual propietario (con PM)</td><td>$714</td><td>$944</td><td>$1.179</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:0.72rem;color:#555;margin-top:0.6rem;">Sin PM: $943 / $1.230 / $1.524 respectivamente. Precio promedio incluye extra por 4to huésped.</p>
+</sec>
+
+<hr>
+
+<sec id="proy">
+  <p class="stag">04 · Proyección 12M</p>
+  <h2>Proyección mensual — escenario base</h2>
+  <table class="mly">
+    <thead><tr><th>Mes</th><th style="text-align:right">Factor</th><th style="text-align:right">Bruto</th><th style="text-align:right">Neto sin PM</th><th style="text-align:right">Neto con PM</th></tr></thead>
+    <tbody id="mlyBody"></tbody>
+  </table>
+  <div class="cc"><div class="ct">Ingresos anuales por escenario (USD)</div><div id="chartWrap"></div></div>
+</sec>
+
+<hr>
+
+<sec id="est">
+  <p class="stag">05 · Estrategia</p>
+  <h2>Estrategia de gestión</h2>
+  <div class="sgrid">
+    <div class="si"><h4>🏠 Propietario como HOST PRINCIPAL — crítico</h4><p>El dueño del departamento debe ser el titular de la cuenta de Airbnb. Distrito BA opera como <strong>co-anfitrión</strong>. Si el administrador es el host principal y hay un cambio de gestión, el anuncio se elimina y se pierden todas las reseñas: hay que empezar de cero con precios agresivos para posicionarse. Con el dueño como host principal, el historial de reseñas sobrevive a cualquier cambio de gestión.</p></div>
+    <div class="si"><h4>💰 Precio base + extra por 4to huésped</h4><p>El precio base se publica para 2-3 personas ($50-60/n en arranque). El 4to huésped genera un cargo adicional de $15-20/noche. Esto permite competir en precio para parejas y grupos de 3, sin resignar ingreso cuando el depto se llena. El precio promedio de $68/n del escenario base ya incluye este mix de reservas.</p></div>
+    <div class="si"><h4>📅 Ocupación &gt;80% con pricing estacional</h4><p>El objetivo es mantener ocupación constante por encima del 80% ajustando el precio por temporada, no reduciendo disponibilidad. En enero/diciembre (pico): subir precio 15-20%. En mayo/junio (baja): bajar precio 10-15%. La demanda en Palermo permite mantener la ocupación alta si el precio acompaña al mercado.</p></div>
+    <div class="si"><h4>🎨 Mejoras de decoración = salto de precio</h4><p>La diferencia entre $60 y $80 promedio es casi siempre visual. Con inversión acotada en decoración (iluminación cálida, cuadros, plantas, ropa de cama de diseño) el depto puede reposicionarse en el segmento superior. Las fotos profesionales post-mejora son la palanca más eficiente.</p></div>
+    <div class="si"><h4>👤 Perfil de huésped ideal</h4><p>Parejas internacionales (Europa, EEUU) en estadías de 5-10 noches, grupos de 3-4 amigos en viaje de ocio, nómadas digitales que valoran cocina equipada y conexión estable, y profesionales en Buenos Aires por trabajo que prefieren el confort de un depto al hotel.</p></div>
+    <div class="si"><h4>📍 La ubicación sigue siendo el activo clave</h4><p>Palermo Hollywood tiene demanda internacional sostenida todo el año. El anuncio debe comunicar claramente la ubicación en el título y descripción: restaurantes, bares y transporte a metros. La ventaja competitiva en Palermo no es el depto en sí, sino estar en el barrio correcto.</p></div>
+  </div>
+
+  <div class="btitle" style="margin-top:1.75rem;">Roadmap de posicionamiento y precios</div>
+  <div style="background:white;border-radius:10px;padding:1.25rem;border:1px solid rgba(0,0,0,0.06);">
+    <p style="font-size:0.82rem;color:#444;line-height:1.7;margin-bottom:1.25rem;">El arranque requiere precios competitivos para ganar posicionamiento en la plataforma. Con anuncio nuevo, la prioridad es acumular reseñas de 5 estrellas: eso define el ranking y permite subir el precio de forma sustentable. El pricing estacional reemplaza las variaciones de ocupación.</p>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:0.75rem;">
+      <div style="border-left:3px solid var(--gold);padding-left:0.75rem;">
+        <div style="font-size:0.65rem;text-transform:uppercase;letter-spacing:1px;color:var(--gold);font-weight:600;margin-bottom:0.3rem;">Fase 1 · Mes 1-2</div>
+        <div style="font-size:0.82rem;font-weight:600;color:var(--green-dark);margin-bottom:0.25rem;">Arranque agresivo</div>
+        <p style="font-size:0.75rem;color:#555;line-height:1.5;">Publicar a $50-55/n base. Precio de entrada para competir por ranking. Prioridad: primeras 10 reseñas de 5 estrellas.</p>
+      </div>
+      <div style="border-left:3px solid var(--gold);padding-left:0.75rem;">
+        <div style="font-size:0.65rem;text-transform:uppercase;letter-spacing:1px;color:var(--gold);font-weight:600;margin-bottom:0.3rem;">Fase 2 · Mes 2-4</div>
+        <div style="font-size:0.82rem;font-weight:600;color:var(--green-dark);margin-bottom:0.25rem;">Guest Favorite ⭐</div>
+        <p style="font-size:0.75rem;color:#555;line-height:1.5;">Con <strong>10 calificaciones de 5 estrellas</strong> se obtiene el badge. Mayor visibilidad orgánica en búsquedas.</p>
+      </div>
+      <div style="border-left:3px solid var(--gold);padding-left:0.75rem;">
+        <div style="font-size:0.65rem;text-transform:uppercase;letter-spacing:1px;color:var(--gold);font-weight:600;margin-bottom:0.3rem;">Fase 3 · Mes 3-6</div>
+        <div style="font-size:0.82rem;font-weight:600;color:var(--green-dark);margin-bottom:0.25rem;">Escalado de precio</div>
+        <p style="font-size:0.75rem;color:#555;line-height:1.5;">Subir a $60-65/n base + extra 4to hués. Activar pricing estacional. Mejoras de decoración.</p>
+      </div>
+      <div style="border-left:3px solid var(--green);padding-left:0.75rem;">
+        <div style="font-size:0.65rem;text-transform:uppercase;letter-spacing:1px;color:var(--green);font-weight:600;margin-bottom:0.3rem;">Fase 4 · Mes 6+</div>
+        <div style="font-size:0.82rem;font-weight:600;color:var(--green-dark);margin-bottom:0.25rem;">Precio optimista</div>
+        <p style="font-size:0.75rem;color:#555;line-height:1.5;">$68-80/n promedio con badge activo, pricing dinámico y picos de temporada alta a $90+.</p>
+      </div>
+    </div>
+  </div>
+</sec>
+
+<footer>
+  <strong>Distrito BA</strong> · Gestión profesional de alquileres temporarios<br>
+  <span style="margin-top:0.4rem;display:block;">TheLatinvestor Buenos Aires Airbnb 2026 · AirROI STR Report 2026 · Airbtics Buenos Aires 2026 · Datos agosto 2026</span>
+</footer>
+
+<script>
+// ── CONSTANTES A AJUSTAR POR PROPIEDAD ──────────────────────────────────────
+const prices=[45,50,55,60,65,68,70,75,80,90];
+const occs=[0.78,0.80,0.82,0.83,0.85,0.88];
+const COM=0.155, PM=0.20, EXP=200;
+const BP=68, BO=0.83;
+const P_CONS=55, OCC_CONS=0.82;
+const P_BASE=68, OCC_BASE=0.83;
+const P_OPT=80, OCC_OPT=0.85;
+// ────────────────────────────────────────────────────────────────────────────
+
+function hc(v,mn,mx){
+  const r=Math.max(0,Math.min(1,(v-mn)/(mx-mn)));
+  return`rgb(${Math.round(255-r*209)},${Math.round(255-r*169)},${Math.round(255-r*203)})`;
+}
+
+// Heatmap — neto con PM
+const all=occs.flatMap(o=>prices.map(p=>p*30*o*(1-COM)*(1-PM)-EXP));
+const mn=Math.min(...all),mx=Math.max(...all);
+const t=document.getElementById('hmTbl');
+const h=document.createElement('tr');
+h.innerHTML='<th>Occ \\ $/n</th>'+prices.map(p=>`<th>$${p}</th>`).join('');
+t.appendChild(h);
+occs.forEach(o=>{
+  const tr=document.createElement('tr');
+  const th=document.createElement('th');
+  th.textContent=Math.round(o*100)+'%';
+  th.style.cssText='background:var(--green);color:white;padding:0.45rem 0.6rem;text-align:left;font-size:0.7rem;';
+  tr.appendChild(th);
+  prices.forEach(p=>{
+    const net=p*30*o*(1-COM)*(1-PM)-EXP;
+    const isB=p===BP&&o===BO;
+    const td=document.createElement('td');
+    const bg=isB?'#C9A84C':hc(net,mn,mx);
+    const ratio=(net-mn)/(mx-mn);
+    const fg=isB?'white':(ratio>0.55?'white':'#222');
+    td.style.cssText=`background:${bg};color:${fg};font-weight:${isB?700:400};padding:0.4rem 0.55rem;text-align:center;border:1px solid rgba(255,255,255,0.2);font-size:0.72rem;`;
+    td.textContent=(isB?'★ ':'')+'$'+Math.round(net).toLocaleString('es-AR');
+    tr.appendChild(td);
+  });
+  t.appendChild(tr);
+});
+
+// Proyección 12M — escenario base
+const MESES=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+const FACTOR=[1.10,1.15,1.05,0.95,0.85,0.85,1.10,0.90,0.90,0.90,1.10,1.15];
+const baseBruto=P_BASE*30*OCC_BASE;
+const basePostCom=baseBruto*(1-COM);
+const basePostPM=basePostCom*(1-PM);
+let tBr=0,tNs=0,tNc=0;
+const tbody=document.getElementById('mlyBody');
+MESES.forEach((m,i)=>{
+  const f=FACTOR[i];
+  const br=Math.round(baseBruto*f);
+  const ns=Math.round(basePostCom*f-EXP);
+  const nc=Math.round(basePostPM*f-EXP);
+  tBr+=br; tNs+=ns; tNc+=nc;
+  const tr=document.createElement('tr');
+  tr.innerHTML=`<td>${m}</td><td style="text-align:right">${f.toFixed(2)}</td><td style="text-align:right">$${br.toLocaleString('es-AR')}</td><td style="text-align:right">$${ns.toLocaleString('es-AR')}</td><td style="text-align:right">$${nc.toLocaleString('es-AR')}</td>`;
+  tbody.appendChild(tr);
+});
+const tot=document.createElement('tr');
+tot.className='tr';
+tot.innerHTML=`<td>TOTAL ANUAL</td><td style="text-align:right">12,00</td><td style="text-align:right">$${tBr.toLocaleString('es-AR')}</td><td style="text-align:right">$${tNs.toLocaleString('es-AR')}</td><td style="text-align:right">$${tNc.toLocaleString('es-AR')}</td>`;
+tbody.appendChild(tot);
+
+// Bar chart anual por escenario
+(function(){
+  function calcAnual(price,occ){
+    const mB=price*30*occ;
+    const postCom=mB*(1-COM);
+    const postPM=postCom*(1-PM);
+    let b=0,s=0,c=0;
+    FACTOR.forEach(f=>{
+      b+=Math.round(mB*f);
+      s+=Math.round(postCom*f-EXP);
+      c+=Math.round(postPM*f-EXP);
+    });
+    return{bruto:b,sinPM:s,conPM:c};
+  }
+  const cons=calcAnual(P_CONS,OCC_CONS);
+  const base=calcAnual(P_BASE,OCC_BASE);
+  const opt=calcAnual(P_OPT,OCC_OPT);
+  const scenarios=[
+    {lbl:['Conservador',`$${P_CONS} · ${Math.round(OCC_CONS*100)}%`],b:cons.bruto,s:cons.sinPM,c:cons.conPM},
+    {lbl:['Base',`$${P_BASE} · ${Math.round(OCC_BASE*100)}%`],b:base.bruto,s:base.sinPM,c:base.conPM},
+    {lbl:['Optimista',`$${P_OPT} · ${Math.round(OCC_OPT*100)}%`],b:opt.bruto,s:opt.sinPM,c:opt.conPM}
+  ];
+  const maxV=Math.max(...scenarios.map(s=>s.b));
+  const W=820,H=220,PL=62,PR=16,PT=12,PB=52,cW=W-PL-PR,cH=H-PT-PB;
+  const colors={b:'rgba(100,149,237,0.75)',s:'rgba(201,168,76,0.9)',c:'rgba(46,86,52,0.85)'};
+  const nBars=3,gap=18,gGap=32,bW=Math.floor((cW-3*(nBars-1)*gap-2*gGap)/(3*nBars));
+  function fmt(v){return'$'+(v/1000).toFixed(0)+'k';}
+  let svg=`<svg viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg" style="width:100%;font-family:Inter,sans-serif">`;
+  [0,0.25,0.5,0.75,1].forEach(tt=>{
+    const y=PT+cH*tt,val=Math.round(maxV*(1-tt));
+    svg+=`<line x1="${PL}" y1="${y}" x2="${W-PR}" y2="${y}" stroke="#ddd" stroke-width="1"/>`;
+    svg+=`<text x="${PL-6}" y="${y+4}" text-anchor="end" font-size="10" fill="#666">${fmt(val)}</text>`;
+  });
+  scenarios.forEach((sc,gi)=>{
+    const gX=PL+gi*(nBars*bW+(nBars-1)*gap+gGap);
+    [sc.b,sc.s,sc.c].forEach((v,bi)=>{
+      const x=gX+bi*(bW+gap),bh=(v/maxV)*cH,y=PT+cH-bh;
+      const col=[colors.b,colors.s,colors.c][bi];
+      svg+=`<rect x="${x}" y="${y}" width="${bW}" height="${bh}" rx="3" fill="${col}"/>`;
+      if(bh>18)svg+=`<text x="${x+bW/2}" y="${y+12}" text-anchor="middle" font-size="9" fill="white" font-weight="600">${fmt(v)}</text>`;
+    });
+    const cx=gX+((nBars*bW+(nBars-1)*gap)/2);
+    svg+=`<text x="${cx}" y="${H-32}" text-anchor="middle" font-size="11" font-weight="600" fill="#222">${sc.lbl[0]}</text>`;
+    svg+=`<text x="${cx}" y="${H-18}" text-anchor="middle" font-size="10" fill="#555">${sc.lbl[1]}</text>`;
+  });
+  const leg=[['Bruto',colors.b],['Neto sin PM',colors.s],['Neto con PM',colors.c]];
+  let lx=PL;
+  leg.forEach(([l,col])=>{
+    svg+=`<rect x="${lx}" y="2" width="10" height="10" rx="2" fill="${col}"/>`;
+    svg+=`<text x="${lx+14}" y="11" font-size="10" fill="#444">${l}</text>`;
+    lx+=l.length*6+28;
+  });
+  svg+='</svg>';
+  document.getElementById('chartWrap').innerHTML=svg;
+})();
+</script>
+
+</body>
+</html>
